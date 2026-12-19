@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="给学龄前孩子练识字的地铁售票机小游戏。听「去××站」，在线路图上点出这一站。" />
+  <title>地铁售票机</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23fffdf8' stroke='%231b2437' stroke-width='3'/%3E%3Cpath d='M6 16h20' stroke='%23e23d3d' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M16 6v20' stroke='%231c6dd0' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="machine" id="machine">
+    <header class="top">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <h1>地铁售票机</h1>
+      </div>
+      <p class="count" id="count">已经拿到 0 张票</p>
+    </header>
+
+    <section class="screen">
+      <div class="prompt">
+        <p class="sentence" aria-live="polite">
+          <span class="lead">去</span>
+          <span class="name" id="target-name"></span>
+          <span class="lead">站</span>
+        </p>
+        <button type="button" class="replay is-invite" id="replay">听一听</button>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+
+      <div class="map-fit" id="map-fit">
+        <div class="map-stage" id="map-stage" role="group" aria-label="地铁线路图">
+          <svg id="rails" aria-hidden="true"></svg>
+          <div class="station-layer" id="station-layer"></div>
+        </div>
+      </div>
+
+      <p class="legend">
+        <span><i class="swatch swatch-red" aria-hidden="true"></i>红线</span>
+        <span><i class="swatch swatch-blue" aria-hidden="true"></i>蓝线</span>
+        <span><i class="swatch swatch-both" aria-hidden="true"></i>星星两条线都停</span>
+      </p>
+    </section>
+
+    <footer class="dispenser">
+      <div class="slot" aria-hidden="true"></div>
+      <div class="tray" id="tray">
+        <p class="tray-hint" id="tray-hint">票从这里出来</p>
+        <div class="ticket-slot" id="ticket-slot"></div>
+      </div>
+    </footer>
+
+    <noscript class="noscript">请打开浏览器的 JavaScript，才能玩这个游戏。</noscript>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

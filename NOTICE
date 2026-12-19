@@ -1,0 +1,9 @@
+游戏页面（index.html、style.css、game.js）使用 MIT 许可证，见 LICENSE。
+
+network.js 里的站名、线路和坐标改编自 OpenMetro 项目的 data/cn-shanghai，
+许可证为 Mozilla Public License 2.0：
+https://github.com/Naptie/openmetro
+https://mozilla.org/MPL/2.0/
+
+磁浮线是按龙阳路和浦东1号2号航站楼补上的。线路图是根据这些数据自己画的，
+不是上海地铁官方线路图，也不使用官方标志。
